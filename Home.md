@@ -1,7 +1,7 @@
 Welcome to the dotfiles wiki!
 
 ### References:
-https://github.com/tpope/vim-pathogen
+https://github.com/tpope/vim-pathogen <br>
 https://github.com/tpope/vim-sensible
 
 
