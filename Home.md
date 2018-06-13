@@ -12,3 +12,8 @@ https://github.com/vim-airline/vim-airline-themes
 https://github.com/powerline/fonts
 https://github.com/tpope/vim-fugitive
 ```
+
+### For Projects
+```
+https://github.com/nickstenning/honcho
+```
