@@ -13,6 +13,10 @@ https://github.com/powerline/fonts
 https://github.com/tpope/vim-fugitive
 ```
 
+### ALE for vim
+```
+https://github.com/w0rp/ale#installation-with-pathogen
+```
 ### For Projects
 ```
 https://github.com/nickstenning/honcho
